@@ -1,3 +1,8 @@
 extends: cheminfo
 parserOptions:
   sourceType: module
+overrides:
+  - files: 'src/__tests__/**/*.js'
+    env:
+      jest: true
+      node: true
